@@ -1,0 +1,13 @@
+.container
+{
+    border:5px solid aqua;
+    display:flex;
+    flex-direction:row;
+}
+@media screen and (max-width:400px)
+{
+    .container
+    {
+        flex-direction:column;
+    }
+}
